@@ -6,7 +6,7 @@ This repository only holds the finished app for download. The source code is not
 
 ## Download
 
-Get the latest `.dmg` from [Releases](../../releases/latest). Open it and drag Soulreaper into Applications.
+Get the latest `.dmg` from [Releases](../../releases). Open it and drag Soulreaper into Applications.
 
 The app is signed and notarized by Apple.
 
